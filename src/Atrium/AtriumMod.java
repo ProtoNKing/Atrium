@@ -41,6 +41,5 @@ public class AtriumMod extends Mod{
         KrathaTechTree.load(); 
       */
     }
-    }
 
 }
