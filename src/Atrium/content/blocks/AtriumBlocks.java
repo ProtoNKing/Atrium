@@ -1,5 +1,4 @@
-package kratha.content.blocks;
-import kratha.content.terraplasm.Terraplasm;
+package atrium.content.blocks;
 
 public class AtriumBlocks{
     public static void load(){
