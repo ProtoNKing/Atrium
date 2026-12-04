@@ -17,7 +17,7 @@ import static mindustry.type.ItemStack.with;
 
 public class AtriumProduction {
     public static Block
-    CopperKiln;
+    copperKiln;
     
     public static void load() {
         
