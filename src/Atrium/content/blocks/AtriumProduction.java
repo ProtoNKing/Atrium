@@ -16,11 +16,14 @@ import mindustry.type.*;
 import static mindustry.type.ItemStack.with;
 
 public class AtriumProduction {
-    public static Block 
-  //put block stuff here
+    public static Block
+    
+    
+    public static void load() {
+        
+    }
+}
 
-  //ima go to bed
-  //later me do this
 
 
 
