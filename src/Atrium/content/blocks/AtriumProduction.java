@@ -17,10 +17,23 @@ import static mindustry.type.ItemStack.with;
 
 public class AtriumProduction {
     public static Block
-    
+    CopperKiln;
     
     public static void load() {
         
+        copperKiln = new GenericCrafter("copper kiln"){{
+            requirements(Category.crafting, with(Items.titanium, 60, Items.graphite, 30, Items.lead, 30));
+            craftEffect = Fx.smeltsmoke;
+            outputItem = new ItemStack(Items.copper, 1);
+            craftTime = 30f;
+            size = 2;
+            hasPower = hasItems = true;
+            drawer = new DrawMulti(new DrawDefault(), new DrawFlame(Color.valueOf("ffc099")));
+            ambientSound = Sounds.loopSmelter;
+            ambientSoundVolume = 0.07f;
+
+            consumeItems(with(Items.lead, 1, Items.sand, 1));
+            consumePower(0.60f);
     }
 }
 
