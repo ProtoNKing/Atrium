@@ -28,7 +28,7 @@ public class AtriumMod extends Mod{
     @Override
     public void loadContent(){
         Log.info("atrium");
-        atriumBlocks.load();
+        AtriumBlocks.load();
         // i think this is how you do it
      /* KrathaTeams.load();
         KrathaItems.load();
