@@ -34,6 +34,7 @@ public class AtriumProduction {
 
             consumeItems(with(Items.lead, 1, Items.sand, 1));
             consumePower(0.60f);
+        }};
     }
 }
 
