@@ -5,6 +5,10 @@ import arc.util.*;
 import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
+import atrium.content.blocks.AtriumBlocks;
+import atrium.content.*;
+import mindustry.gen.*;
+
 
 public class AtriumMod extends Mod{
 
