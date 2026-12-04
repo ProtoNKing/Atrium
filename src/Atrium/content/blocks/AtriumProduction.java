@@ -1,4 +1,4 @@
-package atrium.content.blocks
+package atrium.content.blocks;
 
 import arc.graphics.Color;
 import mindustry.world.Block;
