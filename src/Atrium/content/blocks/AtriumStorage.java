@@ -1,7 +1,6 @@
 package atrium.content.blocks;
 
 import arc.graphics.Color;
-import mindustry.content;
 import mindustry.world.Block;
 import mindustry.world.blocks.production.*;
 import mindustry.world.meta.*;
@@ -33,7 +32,7 @@ public class AtriumStorage {
                     squareSprite = false;
                     itemCapacity = 3000;
                     health = 3550;
-                    unitType = unitType.alpha;
+                    unitType = UnitType.alpha;
                     alwaysUnlocked = true;
     }};       
   }
