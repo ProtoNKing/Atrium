@@ -16,12 +16,22 @@ import mindustry.type.*;
 import static mindustry.type.ItemStack.with;
 
 public class AtriumStorage {
+  public static Block
+  coreIgnition;
   
-
   public static void load() {
-        
-        //copperKiln = new GenericCrafter("copper kiln"){{
-            //requirements(Category.crafting, with(Items.titanium, 60, Items.graphite, 30, Items.lead, 30));
-  }};       
+
+
+    
+        coreIgnition = new coreBlock("core-ignition"){{
+                    requirements(Category.effect, with(Items.copper, 100));
+                    size = 2;
+                    isFirstTier = true;
+                    squareSprite = false;
+                    itemCapacity = 3000;
+                    health = 3550;
+                    unitType = unitType.alpha;
+                    alwaysUnlocked = true;
+    }};       
   }
 }
