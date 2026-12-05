@@ -32,7 +32,7 @@ public class AtriumStorage {
                     squareSprite = false;
                     itemCapacity = 3000;
                     health = 3550;
-                    unitType = UnitType.alpha;
+                    unitType = UnitTypes.alpha;
                     alwaysUnlocked = true;
     }};       
   }
