@@ -12,6 +12,8 @@ import mindustry.gen.Sounds;
 import mindustry.content.*;
 import mindustry.world.draw.*;
 import mindustry.type.*;
+import mindustry.world.blocks.storage.*;
+
 
 import static mindustry.type.ItemStack.with;
 
