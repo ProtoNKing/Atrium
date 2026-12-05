@@ -1,6 +1,7 @@
 package atrium.content.blocks;
 
 import arc.graphics.Color;
+import mindustry.content;
 import mindustry.world.Block;
 import mindustry.world.blocks.production.*;
 import mindustry.world.meta.*;
