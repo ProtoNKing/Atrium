@@ -23,7 +23,7 @@ public class AtriumStorage {
 
 
     
-        coreIgnition = new coreBlock("core-ignition"){{
+        coreIgnition = new CoreBlock("core-ignition"){{
                     requirements(Category.effect, with(Items.copper, 100));
                     size = 2;
                     isFirstTier = true;
