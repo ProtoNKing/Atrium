@@ -16,7 +16,12 @@ import mindustry.type.*;
 import static mindustry.type.ItemStack.with;
 
 public class AtriumStorage {
-
-
   
+
+  public static void load() {
+        
+        //copperKiln = new GenericCrafter("copper kiln"){{
+            //requirements(Category.crafting, with(Items.titanium, 60, Items.graphite, 30, Items.lead, 30));
+  }};       
+  }
 }
