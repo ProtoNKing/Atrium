@@ -14,7 +14,7 @@ main: "atrium.AtriumMod"
 description: "stick and rock"
 
 #the mod version
-version: 0.0.1
+version: 0.1
 
 #the minimum game build required to run this mod
 minGameVersion: 160.3
