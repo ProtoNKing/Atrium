@@ -18,6 +18,9 @@ public class AtriumBarrier extends Wall{
     public AtriumBarrier(String name){
         super(name);
     }
+    public int variant(int x, int y, int max){
+        return Mathf.randomSeed(Point2.pack(x, y), 0, Math.max(0, max - 1));
+    }
 
     public AtriumBarrier(String name, int variants, int maxSize){
         super(name);
