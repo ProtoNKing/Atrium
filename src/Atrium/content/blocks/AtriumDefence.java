@@ -30,4 +30,6 @@ public class AtriumDefence{
              health = 380*4;
              size = 2;
          }};
+    }
 }
+  
