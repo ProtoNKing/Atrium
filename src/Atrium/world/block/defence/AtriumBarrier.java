@@ -21,7 +21,7 @@ public class AtriumBarrier extends Wall{
 
     public AtriumBarrier(String name, int variants, int maxSize){
         super(name);
-        this.variants = variants;
+        variants = variants;
         this.maxSize = maxSize;
     }
 
