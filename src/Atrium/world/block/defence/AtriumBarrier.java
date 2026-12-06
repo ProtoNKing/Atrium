@@ -1,7 +1,8 @@
 
 package atrium.world.block.defence;
 
-import mindustry.world.blocks.environment.*;
+import arc.math.*;
+import arc.math.geom.*;
 import arc.*;
 import arc.graphics.g2d.*;
 import arc.math.*;
