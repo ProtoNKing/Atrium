@@ -4,7 +4,7 @@ public class AtriumBlocks{
     public static void load(){
         //AtriumEnv.load();
         //AtriumTurrets.load();
-        //AtriumDefense.load(); 
+        AtriumDefense.load(); 
         AtriumProduction.load();
         //AtriumDistribution.load();
         //AtriumLiquid.load();
