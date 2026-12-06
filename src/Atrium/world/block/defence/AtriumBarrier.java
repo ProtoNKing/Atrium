@@ -6,7 +6,7 @@ import arc.graphics.g2d.*;
 import arc.math.*;
 import mindustry.gen.*;
 import mindustry.world.*;
-import mindustry.world.blocks.defense.*
+import mindustry.world.blocks.defense.*;
 
 import static mindustry.Vars.*;
 
