@@ -19,7 +19,8 @@ import static mindustry.type.ItemStack.*;
 public class AtriumDefence{
 
   public static Block
-    copperBarrier;
+    copperBarrier, copperBarrierLarge;
+  
     public static void load(){
          copperBarrier = new AtriumBarrier("copper-barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
