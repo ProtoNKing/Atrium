@@ -16,3 +16,6 @@ import atrium.world.block.defence.*;
 
 import static mindustry.type.ItemStack.*;
 
+public class AtriumDefence{
+
+}
