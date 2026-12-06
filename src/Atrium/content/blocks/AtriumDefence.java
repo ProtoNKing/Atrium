@@ -19,14 +19,15 @@ import static mindustry.type.ItemStack.*;
 public class AtriumDefence{
 
   public static Block
-    copperBarrier
+    copperBarrier;
     public static void load(){
-         copperBarrier = new Wall("copper-barrier"){{
+         copperBarrier = new AtriumBarrier("copper-barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
          }};
-         copperBarrierLarge = new Wall("copper-barrier-large"){{
+         copperBarrierLarge = new AtriumBarrier("copper-barrier-large"){{
              requirements(Category.defense, with(Items.copoer, 24));
              health = 380*4;
              size = 2;
+         }};
 }
