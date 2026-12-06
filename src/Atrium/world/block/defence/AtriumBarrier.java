@@ -16,6 +16,9 @@ import mindustry.graphics.*;
 import mindustry.world.*;
 import mindustry.world.meta.*;
 import mindustry.content.Blocks;
+import mindustry.tools;
+import mindustry.ctype.*;
+import arc.util.*;
 
 import static mindustry.Vars.*;
 
