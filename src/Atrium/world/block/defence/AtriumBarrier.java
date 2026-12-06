@@ -16,5 +16,5 @@ import mindustry.content.Blocks;
 
 import static mindustry.Vars.*;
 
-public class TiledBarrier extends Wall{
+public class AtriumBarrier extends Wall{
 }
