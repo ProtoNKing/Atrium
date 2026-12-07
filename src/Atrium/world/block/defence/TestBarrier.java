@@ -26,7 +26,7 @@ public class TestBarrier extends Wall{
         super.load();
 
         TextureRegion sheet = Core.atlas.find(name + "-autotile");
-        TextureRegion[][] split = sheet.split(sheet.width / 12, sheet.height / 4);
+        TextureRegion[][] split = sheet.split(sheet.width / 4, sheet.height / 4);
 
         autotileRegionsCustom = new TextureRegion[47];
         int index = 0;
@@ -51,9 +51,5 @@ public class TestBarrier extends Wall{
                 super.drawCached();
             }
         }
-    }
-
-    public Class<? extends Building> getBuilding(){
-        return TestBarrierBuild.class;
     }
 }
