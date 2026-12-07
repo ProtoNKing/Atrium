@@ -6,7 +6,7 @@ import mindustry.world.blocks.defense.Wall;
 public class TestBarrier extends Wall{
     TextureRegion[] autotileRegionsCustom;
 
-    public CustomWall(String name){
+    public TestBarrier(String name){
         super(name);
         autotile = false; // i will render my own regions
     }
@@ -28,7 +28,7 @@ public class TestBarrier extends Wall{
         }
     }
 
-    public class CustomWallBuild extends WallBuild{
+    public class TestBarrierBuild extends WallBuild{
         @Override
         public void drawCached(){
             if(autotileRegionsCustom != null){
@@ -45,6 +45,6 @@ public class TestBarrier extends Wall{
 
     @Override
     public Class<? extends Building> getBuilding(){
-        return CustomWallBuild.class;
+        return TestBarrierBuild.class;
     }
 }
