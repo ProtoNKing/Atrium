@@ -13,6 +13,7 @@ import mindustry.world.blocks.defense.*;
 import mindustry.world.blocks.defense.turrets.*;
 import mindustry.world.draw.*;
 import atrium.world.block.defence.*;
+import atrium.content.blocks.*;
 
 import static mindustry.type.ItemStack.*;
 
