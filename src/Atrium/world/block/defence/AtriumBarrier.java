@@ -15,7 +15,8 @@ import static mindustry.Vars.*;
 public class AtriumBarrier extends Wall{
     public TextureRegion[][][][] sizedRegions;
     public int maxSize = 3;
-
+    public boolean autotile;
+    
     public AtriumBarrier(String name){
         super(name);
     }
