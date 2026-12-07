@@ -53,7 +53,7 @@ public class TestBarrier extends Wall{
         }
     }
 
-    public Class<? extends Building> getBuilding(){
+    public Class<? extends Building> buildType(){
         buildType = TestBarrierBuild::new;
         return TestBarrierBuild.class;
     }
