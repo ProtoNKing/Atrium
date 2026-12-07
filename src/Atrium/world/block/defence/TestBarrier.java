@@ -1,11 +1,17 @@
+package atrium.world.block.defence;
+
+import arc.math.*;
+import arc.math.*;
+import mindustry.gen.*;
+import mindustry.world.*;
 import arc.*;
 import arc.graphics.g2d.*;
 import mindustry.world.blocks.*;
 import mindustry.world.blocks.defense.*;
 import mindustry.world.blocks.defense.Wall.*;
 import mindustry.gen.Building;
-    
 
+import static mindustry.Vars.*;
 
 public class TestBarrier extends Wall{
     TextureRegion[] autotileRegionsCustom;
