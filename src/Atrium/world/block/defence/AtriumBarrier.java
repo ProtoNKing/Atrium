@@ -30,45 +30,6 @@ public class AtriumBarrier extends Wall{
         this.variants = variants;
         this.maxSize = maxSize;
     }
-    public void drawBase(Tile tile){
-        if(autotile){
-            int bits = 0;
-
-            for(int i = 0; i < 8; i++){
-                Tile other = tile.nearby(Geometry.d8[i]);
-                if(checkAutotileSame(tile, other)){
-                    bits |= (1 << i);
-                }
-            }
-
-            int bit = TileBitmask.values[bits];
-
-            TextureRegion region = bit == 13 && autotileMidVariants > 1 ? autotileMidRegions[variant(tile.x, tile.y, autotileMidRegions.length)] : autotileRegions[bit];
-
-            Draw.rect(region, tile.worldx(), tile.worldy());
-        }
-    }
-
-    @Override
-    public void load(){
-        super.load();
-
-        sizedRegions = new TextureRegion[maxSize + 1][Math.max(variants, 1)][][];
-
-        for(int size = 1; size <= maxSize; size++){
-            for(int v = 0; v < Math.max(variants, 1); v++){
-                TextureRegion base = Core.atlas.find(name + "-" + size + "-" + v);
-                int actualSize = size;
-                if(!base.found()) base = Core.atlas.find(name + "-" + size);
-                if(!base.found()){
-                    actualSize = 1; //the 1x1 sprite should not be split like a larger region
-                    base = region;
-                }
-
-                sizedRegions[size][v] = base.split(base.width / actualSize, base.height / actualSize);
-            }
-        }
-    }
 
     long state(Tile tile){
         return world.tiles.getTmpBlockState(tile.array());
