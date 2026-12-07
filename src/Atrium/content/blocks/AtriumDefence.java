@@ -12,6 +12,7 @@ import mindustry.gen.Sounds;
 import mindustry.content.*;
 import mindustry.world.draw.*;
 import mindustry.type.*;
+import mindustry.world.block.defence.*;
 import atrium.world.block.defence.*;
 
 import static mindustry.type.ItemStack.*;
