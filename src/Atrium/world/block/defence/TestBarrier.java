@@ -53,8 +53,8 @@ public class TestBarrier extends Wall{
         }
     }
 
-    @Override
     public Class<? extends Building> getBuilding(){
+        buildType = TestBarrierBuild::new;
         return TestBarrierBuild.class;
     }
 }
