@@ -47,6 +47,7 @@ public class AtriumBarrier extends Wall{
 
             Draw.rect(region, tile.worldx(), tile.worldy());
         }
+    }
 
     @Override
     public void load(){
