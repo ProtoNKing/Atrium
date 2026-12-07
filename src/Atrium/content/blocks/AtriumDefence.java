@@ -17,7 +17,7 @@ import atrium.content.blocks.*;
 
 import static mindustry.type.ItemStack.*;
 
-public class AtriumDefence{
+public class AtriumDefence {
 
   public static Block
     copperBarrier, copperBarrierLarge;
