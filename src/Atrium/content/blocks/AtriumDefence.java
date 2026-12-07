@@ -1,19 +1,18 @@
 package atrium.content.blocks;
 
-import arc.graphics.*;
-import arc.graphics.g2d.*;
-import arc.math.*;
+import arc.graphics.Color;
+import mindustry.world.Block;
+import mindustry.world.blocks.production.*;
+import mindustry.world.meta.*;
+import mindustry.type.Category;
+import mindustry.type.ItemStack;
 import mindustry.content.*;
-import mindustry.entities.bullet.*;
-import mindustry.gen.*;
 import mindustry.graphics.*;
-import mindustry.type.*;
-import mindustry.world.*;
-import mindustry.world.blocks.defense.*;
-import mindustry.world.blocks.defense.turrets.*;
+import mindustry.gen.Sounds;
+import mindustry.content.*;
 import mindustry.world.draw.*;
+import mindustry.type.*;
 import atrium.world.block.defence.*;
-import atrium.content.blocks.*;
 
 import static mindustry.type.ItemStack.*;
 
