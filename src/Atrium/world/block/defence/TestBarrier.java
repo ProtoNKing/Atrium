@@ -1,7 +1,11 @@
-import arc.Core;
-import arc.graphics.g2d.TextureRegion;
-import mindustry.world.blocks.TileBitmask;
-import mindustry.world.blocks.defense.Wall;
+import arc.*;
+import arc.graphics.g2d.*;
+import mindustry.world.blocks.*;
+import mindustry.world.blocks.defense.*;
+import mindustry.world.blocks.defense.Wall.*;
+import mindustry.gen.Building;
+    
+
 
 public class TestBarrier extends Wall{
     TextureRegion[] autotileRegionsCustom;
