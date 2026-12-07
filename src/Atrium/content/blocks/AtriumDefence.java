@@ -28,7 +28,7 @@ public class AtriumDefence{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
          }};
-         copperBarrierLarge = new testBarrier("copper-barrier-large"){{
+         copperBarrierLarge = new TestBarrier("copper-barrier-large"){{
              requirements(Category.defense, with(Items.copper, 24));
              health = 380*4;
              size = 2;
