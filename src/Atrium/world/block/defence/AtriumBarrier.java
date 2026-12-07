@@ -30,6 +30,23 @@ public class AtriumBarrier extends Wall{
         this.variants = variants;
         this.maxSize = maxSize;
     }
+    public void drawBase(Tile tile){
+        if(autotile){
+            int bits = 0;
+
+            for(int i = 0; i < 8; i++){
+                Tile other = tile.nearby(Geometry.d8[i]);
+                if(checkAutotileSame(tile, other)){
+                    bits |= (1 << i);
+                }
+            }
+
+            int bit = TileBitmask.values[bits];
+
+            TextureRegion region = bit == 13 && autotileMidVariants > 1 ? autotileMidRegions[variant(tile.x, tile.y, autotileMidRegions.length)] : autotileRegions[bit];
+
+            Draw.rect(region, tile.worldx(), tile.worldy());
+        }
 
     @Override
     public void load(){
