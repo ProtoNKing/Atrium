@@ -30,6 +30,7 @@ public class AtriumDefence{
              requirements(Category.defense, with(Items.copper, 24));
              health = 380*4;
              size = 2;
+             autotile = true;
          }};
     }
 }
