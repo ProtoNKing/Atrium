@@ -47,7 +47,6 @@ public class TestBarrier extends Wall{
         }
     }
 
-    @Override
     public Class<? extends Building> getBuilding(){
         return TestBarrierBuild.class;
     }
