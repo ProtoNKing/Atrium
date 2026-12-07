@@ -11,6 +11,6 @@ public class AtriumBlocks{
         //AtriumUnits.load();
         AtriumStorage.load();
         //AtriumLogic.load();
-        AtriumDefense.load(); 
+        AtriumDefence.load(); 
     }
 }
