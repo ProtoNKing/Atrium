@@ -3,8 +3,7 @@ package atrium.content.blocks;
 public class AtriumBlocks{
     public static void load(){
         //AtriumEnv.load();
-        //AtriumTurrets.load();
-        AtriumDefense.load(); 
+        //AtriumTurrets.load()
         AtriumProduction.load();
         //AtriumDistribution.load();
         //AtriumLiquid.load();
@@ -12,5 +11,6 @@ public class AtriumBlocks{
         //AtriumUnits.load();
         AtriumStorage.load();
         //AtriumLogic.load();
+        AtriumDefense.load(); 
     }
 }
