@@ -18,7 +18,7 @@ public class TestBarrier extends Wall{
 
     public TestBarrier(String name){
         super(name);
-        autotile = false; // i will render my own regions
+        autotile = false; // i will render my own regions i hope
     }
 
     @Override
