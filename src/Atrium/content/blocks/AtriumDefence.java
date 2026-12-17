@@ -21,14 +21,14 @@ public class AtriumDefence{
 
   public static Block
   // Walls
-    copperBarrier, copperBarrierLarge;
+    Barrier, BarrierLarge;
   
     public static void load(){
-         copperBarrier = new TestBarrier("copper-barrier"){{
+         Barrier = new TestBarrier("copper-barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
          }};
-         copperBarrierLarge = new TestBarrier("copper-barrier-large"){{
+         BarrierLarge = new TestBarrier("copper-barrier-large"){{
              requirements(Category.defense, with(Items.copper, 24));
              health = 380*4;
              size = 2;
