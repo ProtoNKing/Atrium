@@ -24,11 +24,11 @@ public class AtriumDefence{
     Barrier, BarrierLarge;
   
     public static void load(){
-         Barrier = new TestBarrier("copper-barrier"){{
+         Barrier = new TestBarrier("barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
          }};
-         BarrierLarge = new TestBarrier("copper-barrier-large"){{
+         BarrierLarge = new TestBarrier("barrier-large"){{
              requirements(Category.defense, with(Items.copper, 24));
              health = 380*4;
              size = 2;
