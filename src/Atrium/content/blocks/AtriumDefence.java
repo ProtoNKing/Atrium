@@ -27,6 +27,7 @@ public class AtriumDefence{
          Barrier = new TestBarrier("barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
+             autotile = true;
          }};
          BarrierLarge = new TestBarrier("barrier-large"){{
              requirements(Category.defense, with(Items.copper, 24));
