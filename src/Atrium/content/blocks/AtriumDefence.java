@@ -31,7 +31,7 @@ public class AtriumDefence{
              autotile = true;
          }};
          BarrierLarge = new TiledWall("barrier-large"){{
-             requirements(Category.defense()
+             requirements(Category.defense, with());
              size = 2;
              autotile = true;
          }};
