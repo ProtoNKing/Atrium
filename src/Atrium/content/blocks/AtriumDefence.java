@@ -13,6 +13,7 @@ import mindustry.content.*;
 import mindustry.world.draw.*;
 import mindustry.type.*;
 import mindustry.world.blocks.defense.*;
+import mindustry.world.blocks.environment.*;
 import atrium.world.block.defence.*;
 
 import static mindustry.type.ItemStack.*;
@@ -29,9 +30,8 @@ public class AtriumDefence{
              health = 380;
              autotile = true;
          }};
-         BarrierLarge = new TestBarrier("barrier-large"){{
-             requirements(Category.defense, with(Items.copper, 24));
-             health = 380*4;
+         BarrierLarge = new TiledWall("barrier-large"){{
+             requirements(Category.defense()
              size = 2;
              autotile = true;
          }};
