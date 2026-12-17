@@ -103,4 +103,4 @@ public class AtriumBarrier extends Wall{
 
         Draw.rect(regions[Mathf.clamp(cx, 0, regions.length - 1)][Mathf.clamp(size - 1 - cy, 0, regions[0].length - 1)], tile.worldx(), tile.worldy());
     }
-                  }
+} 
