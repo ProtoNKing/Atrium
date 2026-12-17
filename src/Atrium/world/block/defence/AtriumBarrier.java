@@ -44,6 +44,28 @@ public class AtriumBarrier extends Wall{
         }
     }
 
+    
+    @Override
+    public void load(){
+        super.load();
+
+        sizedRegions = new TextureRegion[maxSize + 1][Math.max(variants, 1)][][];
+
+        for(int size = 1; size <= maxSize; size++){
+            for(int v = 0; v < Math.max(variants, 1); v++){
+                TextureRegion base = Core.atlas.find(name + "-" + size + "-" + v);
+                int actualSize = size;
+                if(!base.found()) base = Core.atlas.find(name + "-" + size);
+                if(!base.found()){
+                    actualSize = 1; //the 1x1 sprite should not be split like a larger region
+                    base = region;
+                }
+
+                sizedRegions[size][v] = base.split(base.width / actualSize, base.height / actualSize);
+            }
+        }
+    }
+
     void scan(Tile tile){
         //max size possible
         int size = maxSize;
