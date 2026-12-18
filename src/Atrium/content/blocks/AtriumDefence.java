@@ -25,12 +25,12 @@ public class AtriumDefence{
     Barrier, BarrierLarge;
   
     public static void load(){
-         Barrier = new TestBarrier("barrier"){{
+         Barrier = new TiledWall("barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
              autotile = true;
          }};
-         BarrierLarge = new TiledWall("barrier-large"){{
+         BarrierLarge = new AtriumBarrier("barrier-large"){{
              requirements(Category.defense, with());
              size = 2;
              autotile = true;
