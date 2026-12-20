@@ -32,7 +32,7 @@ public class AtriumTiledBarrier extends TiledWall{
     /** If true, this block uses autotiling; variants are not supported. See https://github.com/GglLfr/tile-gen*/
     public boolean autotile = true;
   
-    public Wall(String name){
+    public AtriumTiledBarrier(String name){
         super(name);
         solid = true;
         destructible = true;
@@ -134,4 +134,5 @@ public class AtriumTiledBarrier extends TiledWall{
             return true;
         }
     }
+}
 }
