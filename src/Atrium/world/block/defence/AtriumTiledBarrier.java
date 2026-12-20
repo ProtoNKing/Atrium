@@ -134,3 +134,4 @@ public class AtriumTiledBarrier extends TiledWall{
             return true;
         }
     }
+}
