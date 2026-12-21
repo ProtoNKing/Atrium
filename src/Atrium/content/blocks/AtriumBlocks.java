@@ -22,7 +22,7 @@ public class AtriumBlocks{
 
   public static Block
   // Walls
-    Barrier, BarrierLarge;
+    Barrier;
   
     public static void load(){
          Barrier = new AtriumBarrier ("barrier"){{
