@@ -1,4 +1,4 @@
-package atrium.world.block.defence;
+package atrium.world.block.defense;
 
 import arc.math.*;
 import arc.math.*;
