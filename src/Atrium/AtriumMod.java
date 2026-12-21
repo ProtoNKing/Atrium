@@ -15,7 +15,7 @@ public class AtriumMod extends Mod{
         Log.info("Loaded atrium");
 
         //listen for game load event
-        Events.on(ClientLoadEvent.class, e -> {
+        /* Events.on(ClientLoadEvent.class, e -> {
             //show dialog upon startup
             Time.runTask(10f, () -> {
                 BaseDialog dialog = new BaseDialog("loaded frog");
@@ -24,8 +24,8 @@ public class AtriumMod extends Mod{
                 dialog.cont.image(Core.atlas.find("Atrium-frog")).pad(20f).row();
                 dialog.cont.button("I see", dialog::hide).size(100f, 50f);
                 dialog.show();
-            });
-        });
+            }); */
+        //});
     }
 
     @Override
