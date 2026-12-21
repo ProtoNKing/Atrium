@@ -34,7 +34,7 @@ public class AtriumTiledWall extends TiledWall{
 
     protected TextureRegion[] autotileRegions;
 
-    public Wall(String name){
+    public AtriumTiledWall(String name){
         super(name);
         solid = true;
         destructible = true;
