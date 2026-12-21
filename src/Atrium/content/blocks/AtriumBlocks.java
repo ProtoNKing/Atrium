@@ -14,7 +14,7 @@ import mindustry.world.draw.*;
 import mindustry.type.*;
 import mindustry.world.blocks.defense.*;
 import mindustry.world.blocks.environment.*;
-import atrium.world.block.defence.*;
+import atrium.world.block.defense.*;
 
 import static mindustry.type.ItemStack.*;
 
