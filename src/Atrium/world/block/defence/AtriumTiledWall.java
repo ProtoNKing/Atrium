@@ -61,15 +61,6 @@ public class AtriumTiledWall extends TiledWall{
     }
 
     @Override
-    public void load(){
-        super.load();
-
-        if(autotile){
-            autotileRegions = TileBitmask.load(name);
-        }
-    }
-
-    @Override
     public void init(){
         if(size == 2 && destroySound == Sounds.unset) destroySound = Sounds.blockExplodeWall;
         if(!flashHit){
@@ -79,10 +70,6 @@ public class AtriumTiledWall extends TiledWall{
         super.init();
     }
 
-    @Override
-    public TextureRegion[] icons(){
-        return new TextureRegion[]{Core.atlas.find(Core.atlas.has(name) ? name : name + "1")};
-    }
 
     public class WallBuild extends Building{
         protected int autotileBits;
