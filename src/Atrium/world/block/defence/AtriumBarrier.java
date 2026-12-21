@@ -13,11 +13,12 @@ import mindustry.gen.Building;
 
 import static mindustry.Vars.*;
 
-public class TestBarrier extends Wall{
+public class AtriumBarrier extends Wall{
     TextureRegion[] autotileRegionsCustom;
 
-    public TestBarrier(String name){
+    public AtriumBarrier(String name){
         super(name);
+        size = 1;
         autotile = true; // i will render my own regions i hope
     }
 
@@ -38,7 +39,7 @@ public class TestBarrier extends Wall{
         }
     }
 
-    public class TestBarrierBuild extends WallBuild{
+    public class AtriumBarrierBuild extends WallBuild{
         @Override
         public void drawCached(){
             if(autotileRegionsCustom != null){
@@ -54,7 +55,7 @@ public class TestBarrier extends Wall{
     }
 
     public Class<? extends Building> buildType(){
-        buildType = TestBarrierBuild::new;
-        return TestBarrierBuild.class;
+        buildType = AtriumBarrierBuild::new;
+        return AtriumBarrierBuild.class;
     }
 }
