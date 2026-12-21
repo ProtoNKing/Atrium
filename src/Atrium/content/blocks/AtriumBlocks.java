@@ -1,16 +1,36 @@
 package atrium.content.blocks;
 
+import arc.graphics.Color;
+import mindustry.world.Block;
+import mindustry.world.blocks.production.*;
+import mindustry.world.meta.*;
+import mindustry.type.Category;
+import mindustry.type.ItemStack;
+import mindustry.content.*;
+import mindustry.graphics.*;
+import mindustry.gen.Sounds;
+import mindustry.content.*;
+import mindustry.world.draw.*;
+import mindustry.type.*;
+import mindustry.world.blocks.defense.*;
+import mindustry.world.blocks.environment.*;
+import atrium.world.block.defence.*;
+
+import static mindustry.type.ItemStack.*;
+
 public class AtriumBlocks{
+
+  public static Block
+  // Walls
+    Barrier, BarrierLarge;
+  
     public static void load(){
-        //AtriumEnv.load();
-        //AtriumTurrets.load()
-        AtriumProduction.load();
-        //AtriumDistribution.load();
-        //AtriumLiquid.load();
-        //AtriumPower.load();
-        //AtriumUnits.load();
-        AtriumStorage.load();
-        //AtriumLogic.load();
-        AtriumDefence.load(); 
+         Barrier = new AtriumBarrier ("barrier"){{
+             requirements(Category.defense, with(Items.copper, 6));
+             health = 380;
+             autotile = true;
+         }};
+         
     }
 }
+  
