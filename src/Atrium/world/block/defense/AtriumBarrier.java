@@ -32,9 +32,9 @@ public class AtriumBarrier extends Wall{
         autotileRegionsCustom = new TextureRegion[47];
         int index = 0;
 
-        for(int y = split.length - 1; y >= 0 && index < 47; y--){
-            for(int x = 0; x < split[y].length && index < 47; x++){
-                autotileRegionsCustom[index++] = split[y][x];
+        for(int row = split[0].length - 1; row >= 0 && index < 47; row--){
+            for(int column = 0; column < split.length && index < 47; column++){
+                autotileRegionsCustom[index++] = split[column][row];
             }
         }
     }
