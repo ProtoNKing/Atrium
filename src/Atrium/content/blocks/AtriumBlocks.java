@@ -25,7 +25,7 @@ public class AtriumBlocks{
     Barrier;
   
     public static void load(){
-         Barrier = new AtriumBarrier ("barrier"){{
+         barrier = new AtriumBarrier ("barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
              health = 380;
              autotile = true;
