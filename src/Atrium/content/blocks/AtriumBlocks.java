@@ -22,12 +22,12 @@ public class AtriumBlocks{
 
   public static Block
   // Walls
-    barrier;
+    hardenedClayBarrier;
   
     public static void load(){
-         barrier = new AtriumBarrier ("barrier"){{
+         hardenedClayBarrier = new AtriumBarrier ("Hardened Clay Barrier"){{
              requirements(Category.defense, with(Items.copper, 6));
-             health = 380;
+             health = 520;
              autotile = true;
          }};
          
