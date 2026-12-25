@@ -4,10 +4,10 @@ import mindustry.world.meta.Stat;
 import mindustry.world.meta.StatCat;
 
 public class AtriumStats {
-  public static final Stat
+  public static final AtriunStat
   
-  magicCapacity = new Stat("magic-capacity"),
-  magicImpurity = new Stat("magic-impurity"),
+  magicCapacity = new Stat("magicCapacity"),
+  magicImpurity = new Stat("magicImpurity"),
   
   
 }
