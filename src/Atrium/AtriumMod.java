@@ -40,6 +40,7 @@ public class AtriumMod extends Mod{
         AtriumEnvironmentBlocks.load()
         AtriumUnitsBlocks.load()
         AtriumLogicBlocks.load()
+        AtriumItems.load()
         // i think this is how you do it
      /* KrathaTeams.load();
         KrathaItems.load();
