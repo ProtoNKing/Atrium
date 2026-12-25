@@ -43,7 +43,7 @@ public class AtriumMod extends Mod{
         AtriumLogic.load();
         AtriumItems.load();
         AtriumDistrbution.load();
-        // Have to make sure he liquid blocks and liquids are loaded
+        // Have to make sure the liquid blocks and liquids are loaded
         AtriumLiquid.load();
         // i think this is how you do it
      /* KrathaTeams.load();
