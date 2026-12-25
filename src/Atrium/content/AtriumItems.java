@@ -40,8 +40,8 @@ public class AtriumItems {
         Items.titanium, Items.coal, Items.sand, Items.tungsten
       );
 
-      AtriumOnlyItems.addAll(AtriumItems).removeAll(serploItems)
-      AtriumOnlyItems.addAll(AtriumItems).removeAll(erekirItems)
+      AtriumOnlyItems.addAll(AtriumItems).removeAll(serploItems);
+      AtriumOnlyItems.addAll(AtriumItems).removeAll(erekirItems);
           
-      };
-};
+      }
+}
