@@ -17,7 +17,7 @@ import mindustry.world.blocks.storage.*;
 
 import static mindustry.type.ItemStack.*;
 
-public class AtriumConsumerBlocks{
+public class AtriumConsumer{
 
   public static Block
   
