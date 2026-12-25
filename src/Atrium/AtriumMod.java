@@ -32,16 +32,19 @@ public class AtriumMod extends Mod{
     @Override
     public void loadContent(){
         Log.info("Project Atrium Loaded");
-        AtriumDefenseBlocks.load();
-        AtriumSpecialBlocks.load();
-        AtriumProducerBlocks.load();
-        AtriumConsumerBlocks.load();
-        AtriumStorageBlocks.load();
-        AtriumFactoryBlocks.load();
-        AtriumEnvironmentBlocks.load();
-        AtriumUnitBlocks.load();
-        AtriumLogicBlocks.load();
+        AtriumDefense.load();
+        AtriumSpecial.load();
+        AtriumProducer.load();
+        AtriumConsumer.load();
+        AtriumStorage.load();
+        AtriumProduction.load();
+        AtriumEnvironment.load();
+        AtriumUnitProducers.load();
+        AtriumLogic.load();
         AtriumItems.load();
+        AtriumDistrbution.load()
+        // Have to make sure he liquid blocks and liquids are loaded
+        AtriumLiquid.load()
         // i think this is how you do it
      /* KrathaTeams.load();
         KrathaItems.load();
