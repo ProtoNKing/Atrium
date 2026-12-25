@@ -1,4 +1,4 @@
-package atrium.content.AtriunItems;
+package atrium.content.AtriumItems;
 
 import arc.graphics.Color;
 import mindustry.content.Items;
