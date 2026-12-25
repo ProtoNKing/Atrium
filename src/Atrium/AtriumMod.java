@@ -30,8 +30,14 @@ public class AtriumMod extends Mod{
 
     @Override
     public void loadContent(){
-        Log.info("atrium");
-        AtriumBlocks.load();
+        Log.info("Project Atrium Loaded");
+        AtriumDefenseBlocks.load();
+        AtriumSpecialBlocks.load()
+        AtriumProducerBlocks.load()
+        AtriumConsumerBlocks.load()
+        AtriumStorageBlocks.load()
+        AtriumFactoryBlocks.load()
+        AtriumEnvironmentBlocks.load()
         // i think this is how you do it
      /* KrathaTeams.load();
         KrathaItems.load();
