@@ -43,5 +43,5 @@ public class AtriumItems {
       AtriumOnlyItems.addAll(AtriumItems).removeAll(serploItems)
       AtriumOnlyItems.addAll(AtriumItems).removeAll(erekirItems)
           
-      }
-}
+      };
+};
