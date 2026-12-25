@@ -14,6 +14,7 @@ import mindustry.world.draw.*;
 import mindustry.type.*;
 import mindustry.world.blocks.defense.*;
 import atrium.world.block.defense.*;
+import atrium.content.*;
 
 import static mindustry.type.ItemStack.*;
 
@@ -25,7 +26,7 @@ public class AtriumDefence{
   
     public static void load(){
          hardenedClayBarrier = new AtriumBarrier ("Hardened Clay Barrier"){{
-             requirements(Category.defense, with(Items.copper, 6));
+             requirements(Category.defense, with(AtriumItems.copper, 6));
              health = 280;
              autotile = true;
          }};
