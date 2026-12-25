@@ -5,7 +5,7 @@ import arc.util.*;
 import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
-import atrium.content.blocks.AtriumBlocks;
+import atrium.content.blocks.*;
 import mindustry.gen.*;
 
 
@@ -38,7 +38,7 @@ public class AtriumMod extends Mod{
         AtriumStorageBlocks.load();
         AtriumFactoryBlocks.load();
         AtriumEnvironmentBlocks.load();
-        AtriumUnitsBlocks.load();
+        AtriumUnitBlocks.load();
         AtriumLogicBlocks.load();
         AtriumItems.load();
         // i think this is how you do it
