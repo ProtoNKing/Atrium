@@ -7,4 +7,5 @@ public class AtriumStats {
 
   magicCapacity = new Stat("magic-capacity", StatCat.items),
   magicImpurity = new Stat("magic-impurity", StatCat.items),
+  
 }
