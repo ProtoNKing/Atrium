@@ -5,6 +5,6 @@ import mindustry.world.meta.StatCat;
 
 public class AtriumStats {
 
-  magicCapacity = new Stat ("magic-capacity", StatCat.items),
-  magicImpurity = new Stat ("magic-impurity", StatCat.items),
+  magicCapacity = new Stat("magic-capacity", StatCat.items),
+  magicImpurity = new Stat("magic-impurity", StatCat.items),
 }
