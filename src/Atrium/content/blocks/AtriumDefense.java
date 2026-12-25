@@ -17,7 +17,7 @@ import atrium.world.block.defense.*;
 
 import static mindustry.type.ItemStack.*;
 
-public class AtriumDefenceBlocks{
+public class AtriumDefence{
 
   public static Block
   // Walls
