@@ -13,24 +13,24 @@ public class AtriumItems {
   clayRocks, clayChunk, clayBrick, hardenedClayBrick;
     
     public static void load() {
-      clayRocks = new Item("clay-rocks", Color.valueOf("8966ff")) {{
+      clayRocks = new Item("clay-rock", Color.valueOf("8966ff")) {{
       // ToDo, Replace Plsceholder color
         
       }};
-      clayChunk = new Item("clay-chunks", Color.valueOf("8966ff")) {{
+      clayChunk = new Item("clay-chunk", Color.valueOf("8966ff")) {{
       // ToDo, Replace Plsceholder color
         
       }};
-      clayBrick = new Item("clay-bricks", Color.valueOf("8966ff")) {{
+      clayBrick = new Item("clay-brick", Color.valueOf("8966ff")) {{
       // ToDo, Replace Plsceholder color
         hardness = 2;
       }};
-      hardenedClayBrick = new Item("hardened-clay-rocks", Color.valueOf("8966ff")) {{
+      hardenedClayBrick = new Item("hardened-clay-brick", Color.valueOf("8966ff")) {{
       // ToDo, Replace Plsceholder color
         hardness = 3;
       }};
       AtriumItems.addAll(
-        clayRocks, clayChunk, clayBrick, hardenedClayBrick
+        clayRock, clayChunk, clayBrick, hardenedClayBrick
       );
 
       AtriumItems.add(
