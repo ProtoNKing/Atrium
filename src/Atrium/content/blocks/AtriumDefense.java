@@ -26,7 +26,7 @@ public class AtriumDefence{
   
     public static void load(){
          hardenedClayBarrier = new AtriumBarrier ("Hardened Clay Barrier"){{
-             requirements(Category.defense, with(AtriumItems.hardenedClayBricks, 2; AtriumItems.clayBricks, 4));
+             requirements(Category.defense, with(AtriumItems.hardenedClayBricks, 2, AtriumItems.clayBricks, 4));
              health = 280;
              autotile = true;
          }};
