@@ -28,7 +28,7 @@ public class AtriumItems {
       // ToDo, Replace Plsceholder color
         hardness = 2;
       }};
-      hardenedClayBricks = new Item("clay-rocks", Color.valueOf("8966ff")) {{
+      hardenedClayBricks = new Item("hardened-clay-rocks", Color.valueOf("8966ff")) {{
       // ToDo, Replace Plsceholder color
         hardness = 1;
       }};
