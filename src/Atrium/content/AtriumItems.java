@@ -3,12 +3,6 @@ package Atrium.content;
 import arc.graphics.Color;
 import mindustry.content.Items;
 import mindustry.type.Item;
-import atrium.world.*;
-
-import static arc.graphics.Color.*;
-
-import static mindustry.content.Items.erekirItems;
-import static mindustry.content.Items.serpuloItems;
 
 
 public class AtriumItems {
