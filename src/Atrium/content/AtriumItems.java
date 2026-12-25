@@ -33,6 +33,13 @@ public class AtriumItems {
         clayRock, clayChunk, clayBrick, hardenedClayBrick
       );
 
+      AtriumItems.add(
+        Items.titanium, Items.coal, Items.sand, Items.tungsten
+      );
+
+      AtriumOnlyItems.addAll(AtriumItems).removeAll(serploItems);
+      AtriumOnlyItems.addAll(AtriumItems).removeAll(erekirItems);
+          
       
       }
 }
